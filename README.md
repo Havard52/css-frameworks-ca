@@ -20,4 +20,8 @@ npm install
 ```
 npm run watch
 ```
+Feedback
+Make sure to comment on the forum. All feedback is very much appreciated.
 
+### Feedback
+Make sure to comment on the forum. All feedback is very much appreciated. 
