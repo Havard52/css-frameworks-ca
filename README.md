@@ -1,27 +1,72 @@
-# css-frameworks-ca
-A fictional social media page, which is about being able to share recipes with each other.
+# ShaRecipes – CSS Frameworks
 
-## Built with
-* HTML
-* Bootrap and Sass
+## Description
 
-## Clone the repo and install dependencies
-Clone this link: (You will be asked where on your machine you want to save the project.)
-```
-https://github.com/ebejmo/css-frameworks-ca.git
-```
-Open the css-frameworks branch
+ShaRecipes is a fictional social media platform designed for people who enjoy cooking and sharing recipes.
 
-### Run
-You'll need node installed on your machine to run the project locally. Open the terminal at the projects root directory and insert the following commands:
-```
-npm install
-```
-```
-npm run watch
-```
-Feedback
-Make sure to comment on the forum. All feedback is very much appreciated.
+The project was developed as part of the CSS Frameworks course at Noroff. The main purpose was to explore how Bootstrap and Sass can be used to create a responsive and consistent user interface.
 
-### Feedback
-Make sure to comment on the forum. All feedback is very much appreciated. 
+## Features
+
+- Sign-in page with form validation
+- Social media feed
+- User profile page
+- Responsive layout
+- Customised Bootstrap components
+
+## Built With
+
+- HTML
+- Bootstrap
+- Sass
+
+## Getting Started
+
+### Installing
+
+Clone the repository:
+
+`git clone https://github.com/Havard52/css-frameworks-ca.git`
+
+Navigate to the project folder:
+
+`cd css-frameworks-ca`
+
+Install the dependencies:
+
+`npm install`
+
+### Running
+
+Build the styles:
+
+`npm run build`
+
+To watch for changes during development:
+
+`npm run watch`
+
+Open index.html using Live Server.
+
+## Improvements
+
+As part of my Portfolio 2 assignment, I revisited the project and made the following improvements:
+
+- Improved the accessibility of the sign-in form.
+- Added email and password validation.
+- Improved the responsive layout on smaller screens.
+- Added autocomplete support to the input fields.
+- Improved the connection between form labels and input fields.
+
+These improvements were made while preserving the original visual identity of the project.
+
+## Live Website
+
+
+
+## Contact
+
+[My GitHub profile](https://github.com/Havard52)
+
+[My Portfolio](https://portfolio-havard.netlify.app/#/)
+
